@@ -1,0 +1,8 @@
+appVersion: 0.1.0
+id: req_1778291399914_ua8w4f26t
+kind: http.request
+method: GET
+name: test
+schemaVersion: 1
+url: https://www.google.de
+version: '1.0'

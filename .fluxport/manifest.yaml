@@ -1,0 +1,41 @@
+appVersion: 0.1.0
+artifacts:
+  - id: demo-collection
+    kind: collection
+    name: 🎯 Load Test Demo (Public API)
+    path: .fluxport/collections/load-test-demo-public-api-demo-collection/collection.yaml
+    updatedAt: '1778279016993'
+  - id: demo-req-3
+    kind: http.request
+    name: Get Comments
+    parentId: demo-collection
+    path: .fluxport/collections/load-test-demo-public-api-demo-collection/requests/get-comments-demo-req-3.yaml
+    updatedAt: '1778279016993'
+  - id: demo-req-1
+    kind: http.request
+    name: Get Post
+    parentId: demo-collection
+    path: .fluxport/collections/load-test-demo-public-api-demo-collection/requests/get-post-demo-req-1.yaml
+    updatedAt: '1778279016993'
+  - id: demo-req-2
+    kind: http.request
+    name: Get User
+    parentId: demo-collection
+    path: .fluxport/collections/load-test-demo-public-api-demo-collection/requests/get-user-demo-req-2.yaml
+    updatedAt: '1778279016993'
+  - id: col_1778291380590_1_fika0aujf
+    kind: collection
+    name: zrdz
+    path: .fluxport/collections/zrdz-col_1778291380590_1_fika0aujf/collection.yaml
+    updatedAt: '2026-05-09T01:49:59.914Z'
+  - id: req_1778291399914_ua8w4f26t
+    kind: http.request
+    name: test
+    parentId: col_1778291380590_1_fika0aujf
+    path: .fluxport/collections/zrdz-col_1778291380590_1_fika0aujf/requests/test-req_1778291399914_ua8w4f26t.yaml
+    updatedAt: '2026-05-09T01:49:59.914Z'
+kind: fluxport.manifest
+schemaVersion: 1
+workspace:
+  layoutVersion: 1
+  sourceOfTruth: .fluxport

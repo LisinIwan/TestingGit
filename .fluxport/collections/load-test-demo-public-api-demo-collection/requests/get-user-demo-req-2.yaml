@@ -1,0 +1,8 @@
+appVersion: 0.1.0
+id: demo-req-2
+kind: http.request
+method: GET
+name: Get User
+schemaVersion: 1
+url: https://jsonplaceholder.typicode.com/users/1
+version: '1.0'

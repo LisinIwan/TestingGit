@@ -1,0 +1,8 @@
+appVersion: 0.1.0
+createdAt: '2026-05-08T22:23:36.993Z'
+id: demo-collection
+kind: collection
+name: 🎯 Load Test Demo (Public API)
+schemaVersion: 1
+updatedAt: '2026-05-08T22:23:36.993Z'
+version: '1.0'

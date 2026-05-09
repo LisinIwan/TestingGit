@@ -1,0 +1,8 @@
+appVersion: 0.1.0
+id: demo-req-1
+kind: http.request
+method: GET
+name: Get Post
+schemaVersion: 1
+url: https://jsonplaceholder.typicode.com/posts/1
+version: '1.0'
