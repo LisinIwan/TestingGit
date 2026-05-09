@@ -1,0 +1,8 @@
+appVersion: 0.1.0
+id: req_1778293692622_gi7v2pwjg
+kind: http.request
+method: GET
+name: Git Test
+schemaVersion: 1
+url: https://github.com/LisinIwan/Test-App
+version: '1.0'

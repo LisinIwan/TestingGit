@@ -27,13 +27,19 @@ artifacts:
     kind: collection
     name: zrdz
     path: .fluxport/collections/zrdz-col_1778291380590_1_fika0aujf/collection.yaml
-    updatedAt: '2026-05-09T01:49:59.914Z'
+    updatedAt: '2026-05-09T02:28:12.622Z'
+  - id: req_1778293692622_gi7v2pwjg
+    kind: http.request
+    name: Git Test
+    parentId: col_1778291380590_1_fika0aujf
+    path: .fluxport/collections/zrdz-col_1778291380590_1_fika0aujf/requests/git-test-req_1778293692622_gi7v2pwjg.yaml
+    updatedAt: '2026-05-09T02:28:12.622Z'
   - id: req_1778291399914_ua8w4f26t
     kind: http.request
     name: test
     parentId: col_1778291380590_1_fika0aujf
     path: .fluxport/collections/zrdz-col_1778291380590_1_fika0aujf/requests/test-req_1778291399914_ua8w4f26t.yaml
-    updatedAt: '2026-05-09T01:49:59.914Z'
+    updatedAt: '2026-05-09T02:28:12.622Z'
 kind: fluxport.manifest
 schemaVersion: 1
 workspace:
